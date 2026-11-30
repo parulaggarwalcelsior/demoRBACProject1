@@ -1,0 +1,7 @@
+./credentials_test.go
+./definitions_test.go
+./environment_test.go
+./helpers_test.go
+./lifecycle_test.go
+./references_test.go
+./values_test.go
